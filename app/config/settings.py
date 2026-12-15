@@ -221,7 +221,11 @@ AUDITORIA_ROUTING_PLAN_FIELD_ID: str = os.getenv(
 AUDITORIA_ROUTING_BLACK_VALUES: list[str] = _parse_csv_values(
     os.getenv(
         "AUDITORIA_ROUTING_BLACK_VALUES",
-        "Black Linear 25%,BLACK,Performance 15% (COPEL/CELESC),Max 25% (COPEL/CELESC)",
+        (
+            "Black Linear 25%,BLACK,Performance 15% (COPEL/CELESC),"
+            "Max 25% (COPEL/CELESC),Performance 15% (ESS),Max 20% (ESS),"
+            "Performance 20%,MAX ESPECIAL AMBAR"
+        ),
     )
 )
 AUDITORIA_ROUTING_ONBOARDING_LIST_ID: str = os.getenv(
