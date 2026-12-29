@@ -223,7 +223,8 @@ AUDITORIA_ROUTING_BLACK_VALUES: list[str] = _parse_csv_values(
         "AUDITORIA_ROUTING_BLACK_VALUES",
         (
             "Black Linear 25%,BLACK,Performance 15% (COPEL/CELESC),"
-            "Max 25% (COPEL/CELESC),Performance 15% (ESS),Max 20% (ESS),"
+            "Max 25% (COPEL/CELESC),Max 30% (COPEL/CELESC),"
+            "Performance 15% (ESS),Max 20% (ESS),"
             "Performance 20%,MAX ESPECIAL AMBAR"
         ),
     )
