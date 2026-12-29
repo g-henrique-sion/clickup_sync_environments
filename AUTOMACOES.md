@@ -154,19 +154,26 @@ destino:
 | Valor presente em `AUDITORIA_ROUTING_BLACK_VALUES` | `AUDITORIA_ROUTING_ONBOARDING_BLACK_LIST_ID` |
 | Qualquer outro valor | `AUDITORIA_ROUTING_ONBOARDING_LIST_ID` |
 
+Apesar do nome das variaveis com `BLACK`, os destinos padrao desse roteiro sao
+Onboarding Autoconsumo (`901324946417`) e Planejamento Autoconsumo
+(`901321549851`), conforme os IDs configurados no projeto.
+
 Valores configurados em `AUDITORIA_ROUTING_BLACK_VALUES` por padrao:
 
 - `Black Linear 25%`.
 - `BLACK`.
 - `Performance 15% (COPEL/CELESC)`.
 - `Max 25% (COPEL/CELESC)`.
+- `Max 30% (COPEL/CELESC)`.
 - `Performance 15% (ESS)`.
 - `Max 20% (ESS)`.
 - `Performance 20%`.
 - `MAX ESPECIAL AMBAR`.
 
-Os quatro planos de autoconsumo acima seguem para Onboarding Autoconsumo neste
-status e para Planejamento Autoconsumo quando entram em `enviado para rateio`.
+O plano `Max 30% (COPEL/CELESC)` segue para Onboarding Autoconsumo neste
+status e para Planejamento Autoconsumo quando entra em `enviado para rateio`.
+Se `AUDITORIA_ROUTING_BLACK_VALUES` estiver definido no ambiente, inclua o
+plano nessa lista para manter o roteamento.
 
 A task criada e um marco, recebe relacionamento com a task de auditoria, recebe
 status `telefone etapa 1` e recebe apenas campos que existem no schema da lista
